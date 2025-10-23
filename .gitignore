@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.pytest_cache/
+*.mypy_cache/
+*.coverage
+.coverage.*
+.pytest_cache/
+.cache/
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Logs
+*.log
+logs/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints
+
+# Environment variables
+.env
+
+# Docker
+*.pid
+*.tar
+*.bak
+*.swp
+.dockerignore
+
+# Node (if you later add frontend)
+node_modules/
+
+# Build / dist
+dist/
+build/
+*.egg

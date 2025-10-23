@@ -1,0 +1,37 @@
+# Auto normalize line endings
+* text=auto eol=lf
+
+# Python code → diff normally
+*.py diff=python
+
+# Jupyter notebooks → treat as binary (avoid massive JSON diffs)
+*.ipynb binary
+
+# Data files → binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.csv text
+*.json text
+*.yaml text
+*.yml text
+
+# Images → binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.svg text
+
+# Logs → text (don’t bother with diffs usually)
+*.log -diff
+
+# Shell / Makefiles → LF endings
+*.sh text eol=lf
+Makefile text eol=lf
+Dockerfile text eol=lf
+compose.yml text eol=lf
+docker-compose.yml text eol=lf
+
+# Env files → don’t diff (can contain secrets)
+.env -diff

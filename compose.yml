@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    volumes:
+      - ./src:/app/src
+    working_dir: /app
+    env_file:
+      - .env
+    command: python -m src.main
